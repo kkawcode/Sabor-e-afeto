@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sabor & Afeto</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-heart"></i>
+
+            <div>
+                <h1>Sabor & <span>Afeto</span></h1>
+                <p>Doces • Salgados • Comidas</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#inicio" class="ativo">Início</a>
+            <a href="#categorias">Cardápio</a>
+            <a href="#novidades">Novidades</a>
+            <a href="#promocoes">Promoções</a>
+        </nav>
+
+        <div class="acoes">
+
+            <div class="pesquisa">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar produtos...">
+            </div>
+
+            <i class="fa-regular fa-user"></i>
+
+            <div class="icone">
+                <i class="fa-regular fa-heart"></i>
+                <span>0</span>
+            </div>
+
+            <div class="icone">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>0</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- BANNER -->
+        <section class="banner" id="inicio">
+
+            <div class="banner-texto">
+
+                <p class="frase">Um sabor especial</p>
+
+                <h2>
+                    para cada
+                    <span>momento</span>
+                </h2>
+
+                <p class="descricao">
+                    Doces, salgados, bolos e muito mais para
+                    adoçar o seu dia e deixar tudo mais gostoso!
+                </p>
+
+                <a href="#categorias" class="botao-principal">
+                    Ver Cardápio
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="banner-imagem">
+                <img src="images/banner.png"
+                    alt="Bolo de chocolate, brigadeiros, coxinha e pastel">
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="secao" id="categorias">
+
+            <div class="titulo-secao">
+
+                <h2>
+                    <i class="fa-regular fa-heart"></i>
+                    Categorias
+                </h2>
+
+                <a href="#">
+                    Ver todas
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="categorias">
+
+                <article class="categoria-card">
+
+                    <img src="images/doces.jpg" alt="Doces">
+
+                    <div class="categoria-icone">
+                        <i class="fa-solid fa-cookie-bite"></i>
+                    </div>
+
+                    <h3>Doces</h3>
+
+                    <a href="#" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="categoria-card">
+
+                    <img src="images/salgados.jpg" alt="Salgados">
+
+                    <div class="categoria-icone laranja">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+
+                    <h3>Salgados</h3>
+
+                    <a href="#" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="categoria-card">
+
+                    <img src="images/bolos.jpg" alt="Bolos">
+
+                    <div class="categoria-icone">
+                        <i class="fa-solid fa-cake-candles"></i>
+                    </div>
+
+                    <h3>Bolos</h3>
+
+                    <a href="#" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="categoria-card">
+
+                    <img src="images/bebidas.jpg" alt="Bebidas">
+
+                    <div class="categoria-icone roxo">
+                        <i class="fa-solid fa-glass-water"></i>
+                    </div>
+
+                    <h3>Bebidas</h3>
+
+                    <a href="#" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOVIDADES -->
+        <section class="secao" id="novidades">
+
+            <div class="titulo-secao">
+
+                <h2>
+                    <i class="fa-regular fa-star"></i>
+                    Novidades
+                </h2>
+
+                <a href="#">
+                    Ver todas
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="produtos">
+
+                <!-- PRODUTO 1 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <img src="images/brigadeiro.jpg"
+                            alt="Brigadeiro Gourmet">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Doces</span>
+
+                    <h3>Brigadeiro Gourmet</h3>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 4,50</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 2 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <img src="images/coxinha.jpg"
+                            alt="Coxinha de Frango">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Salgados</span>
+
+                    <h3>Coxinha de Frango</h3>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 5,00</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 3 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <img src="images/bolo-pote.jpg"
+                            alt="Bolo de Pote de Chocolate">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Bolos</span>
+
+                    <h3>Bolo de Pote (Chocolate)</h3>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 9,90</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 4 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <img src="images/brownie.jpg"
+                            alt="Brownie de Chocolate">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Doces</span>
+
+                    <h3>Brownie</h3>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 7,50</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROMOÇÕES -->
+        <section class="secao" id="promocoes">
+
+            <div class="titulo-secao">
+
+                <h2>
+                    <i class="fa-solid fa-fire"></i>
+                    Promoções
+                </h2>
+
+                <a href="#">
+                    Ver todas
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="produtos">
+
+                <!-- PROMOÇÃO 1 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <span class="desconto">-15%</span>
+
+                        <img src="images/pastel.jpg"
+                            alt="Pastel de Carne">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Salgados</span>
+
+                    <h3>Pastel de Carne</h3>
+
+                    <p class="preco-antigo">R$ 6,00</p>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 5,10</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROMOÇÃO 2 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <span class="desconto">-20%</span>
+
+                        <img src="images/caixa-brigadeiros.jpg"
+                            alt="Caixa com seis brigadeiros">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Doces</span>
+
+                    <h3>Caixa com 6 Brigadeiros</h3>
+
+                    <p class="preco-antigo">R$ 24,00</p>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 19,20</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROMOÇÃO 3 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <span class="desconto">-10%</span>
+
+                        <img src="images/bolo-morango.jpg"
+                            alt="Bolo de Morango">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Bolos</span>
+
+                    <h3>Bolo de Morango (inteiro)</h3>
+
+                    <p class="preco-antigo">R$ 59,90</p>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 53,90</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROMOÇÃO 4 -->
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+
+                        <span class="desconto">-12%</span>
+
+                        <img src="images/kit-festa.jpg"
+                            alt="Kit Festa com salgados">
+
+                        <i class="fa-regular fa-heart favorito"></i>
+
+                    </div>
+
+                    <span class="categoria-produto">Salgados</span>
+
+                    <h3>Kit Festa (10 unidades)</h3>
+
+                    <p class="preco-antigo">R$ 35,00</p>
+
+                    <div class="produto-final">
+
+                        <strong>R$ 30,80</strong>
+
+                        <div>
+                            <button aria-label="Adicionar aos favoritos">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="carrinho" aria-label="Adicionar ao carrinho">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <!-- MARCA -->
+            <div class="footer-logo">
+
+                <h2>
+                    <i class="fa-solid fa-heart"></i>
+                    Sabor & <span>Afeto</span>
+                </h2>
+
+                <p>Doces • Salgados • Comidas</p>
+
+                <p class="carinho">
+                    Feito com carinho para você! ♥
+                </p>
+
+            </div>
+
+
+            <!-- ATENDIMENTO -->
+            <div class="footer-grupo">
+
+                <h3>Atendimento</h3>
+
+                <a href="#">
+                    <i class="fa-regular fa-circle-question"></i>
+                    Central de ajuda
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    Trocas e devoluções
+                </a>
+
+                <a href="#">
+                    <i class="fa-regular fa-circle-check"></i>
+                    Garantia
+                </a>
+
+            </div>
+
+
+            <!-- INSTITUCIONAL -->
+            <div class="footer-grupo">
+
+                <h3>Institucional</h3>
+
+                <a href="#">
+                    <i class="fa-regular fa-user"></i>
+                    Sobre a loja
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-lock"></i>
+                    Política de privacidade
+                </a>
+
+                <a href="#">
+                    <i class="fa-regular fa-circle-question"></i>
+                    Termos de uso
+                </a>
+
+            </div>
+
+
+            <!-- REDES SOCIAIS -->
+            <div class="footer-grupo">
+
+                <h3>Redes sociais</h3>
+
+                <div class="redes">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 Sabor & Afeto. Todos os direitos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
